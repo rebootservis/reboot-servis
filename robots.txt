@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rebootservis.github.io/reboot-servis/sitemap.xml
